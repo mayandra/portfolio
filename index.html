@@ -17,16 +17,16 @@
             <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    <a class="nav-link active" aria-current="page" href="#home">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">About</a>
+                    <a class="nav-link" href="#about">About</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Work</a>
+                    <a class="nav-link" href="#work">Work</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Contact</a>
+                    <a class="nav-link" href="#contact">Contact</a>
                 </li>
             </ul>
             </div>
@@ -34,21 +34,21 @@
     </nav>
 
     <section id="home" class="home container">
-        <div class="row d-flex align-items-center">
-            <div class="col-8">
+        <div class="row d-flex align-items-center flex-md-row flex-column-reverse">
+            <div class="col-12 col-md-8">
                 <h3 class="fw-semibold">Hi! I am</h3>
                 <h1 class="fw-bold">Mayandra Krisna</h1>
                 <p>I am Software Engineer based in Indonesia</p>
                 <a class="btn button" href="images/potrait.png" download="">resume</a>
             </div>
-            <div class="col-4">
+            <div class="col-12 col-md-4 d-flex justify-content-md-end justify-content-center">
                 <img src="images/potrait.png" alt="potrait">
             </div>
         </div>
-        <div class="arrow w-100 d-flex align-items-center flex-column mt-5">
-            <a class="text-decoration-none text-dark" href="#about">More Info</a>
+        <a href="#about" class="text-decoration-none arrow w-100 d-flex align-items-center flex-column mt-5">
+            <div class="text-dark">More Info</div>
             <img id="arrow" class="mt-2" src="images/arrow.svg" alt="arrow icon">
-        </div>
+        </a>
     </section>
 
     <section id="about" class="about container">
@@ -89,10 +89,10 @@
 
     <section id="work" class="work container">
         <div class="row d-flex align-items-center gap-5">
-            <div class="col">
+            <div class="col-12 col-5">
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta corporis atque expedita neque, accusantium reprehenderit minima officia suscipit voluptates enim delectus, sit aspernatur omnis ipsum voluptatum odio qui. Labore quas amet fuga voluptate id adipisci dolorem! Qui doloremque deleniti necessitatibus, exercitationem, magni cumque pariatur, quia fugiat adipisci labore id sit.</p>
             </div>
-            <div class="col work-img">
+            <div class="col-12 col-6 work-img">
                 <div id="work-1" class="work-img-item">
                     <img src="images/work-1.png" alt="work-1">
                 </div>
@@ -108,24 +108,24 @@
 
     <section id="contact" class="contact container">
         <div class="row d-flex align-items-center gap-5">
-            <div class="col">
+            <div class="col-12 col-lg-6">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio libero odio necessitatibus ipsa, natus ad. Temporibus ab aut magnam est! Sed nihil beatae asperiores dolor repudiandae laborum mollitia vitae magnam fuga, sunt, vero, quam dolorum provident laudantium obcaecati quidem! Inventore?</p>
                 <div class="row">
                     <div class="col d-flex align-items-center">
-                        <img src="images/Facebook.svg" alt="Facebook icon">
-                        <p>Mayandra Krisna</p>
+                        <img class="w-25" src="images/Facebook.svg" alt="Facebook icon">
+                        <p class="mb-0 ms-2">Mayandra Krisna</p>
                     </div>
                     <div class="col d-flex align-items-center">
-                        <img src="images/Instagram.svg" alt="Instagram icon">
-                        <p>@Mayandra_krisna</p>
+                        <img class="w-25" src="images/Instagram.svg" alt="Instagram icon">
+                        <p class="mb-0 ms-2">@Mayandra_krisna</p>
                     </div>
                     <div class="col d-flex align-items-center">
-                        <img src="images/Twitter.svg" alt="Twitter icon">
-                        <p>@Mayandra_krisna</p>
+                        <img class="w-25" src="images/Twitter.svg" alt="Twitter icon">
+                        <p class="mb-0 ms-2">@Mayandra_krisna</p>
                     </div>
                 </div>
             </div>
-            <div class="col">
+            <div class="col-12 col-lg-5">
                 <form class="contact-form" onsubmit="onFormSubmit(event)">
                     <div class="mb-3">
                         <label for="inp_email" class="form-label">Email address</label>
